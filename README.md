@@ -1,14 +1,10 @@
- <div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/PLACEHOLDER" width="160" alt="Mohamad's profile picture" />
-
-# Hey, I'm Mohamad 👋
-
-### Computer Engineer | Full-Stack Developer | Software Builder
-
-**Turning ideas into functional, scalable, and meaningful digital experiences.**
-
+<div align="center">
+  <img src="./mohamad-github-banner%20(1).gif"
+       width="100%"
+       alt="Mohamad - Computer Engineer and Software Developer" />
 </div>
+
+<br/>
 
 ---
 
