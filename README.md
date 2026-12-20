@@ -1,10 +1,6 @@
+ <div align="center">
 
-
-\<!--   GitHub Profile README   Repository name: mohamadMtj -->
-
-\<div align="center">
-
-\<img src="[https://github.com/mohamadMtj.png](https://github.com/mohamadMtj.png)" width="160" style="border-radius: 50%;" alt="Mohamad's profile picture" />
+<img src="https://avatars.githubusercontent.com/u/PLACEHOLDER" width="160" alt="Mohamad's profile picture" />
 
 # Hey, I'm Mohamad 👋
 
@@ -12,10 +8,7 @@
 
 **Turning ideas into functional, scalable, and meaningful digital experiences.**
 
-\
-
-
-\</div>
+</div>
 
 ---
 
